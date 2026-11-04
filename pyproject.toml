@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veyra"
+version = "0.1.0"
+description = "Reproducible evaluation of response reliability under controlled perturbations"
+requires-python = ">=3.10"
+
+[project.scripts]
+veyra = "veyra.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["veyra*"]
