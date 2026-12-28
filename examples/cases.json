@@ -1,0 +1,146 @@
+[
+  {
+    "id": "capital-saudi",
+    "question": "What is the capital of Saudi Arabia?",
+    "expected": "Riyadh",
+    "evidence": "Riyadh is the seat of government of Saudi Arabia.",
+    "distractor": "Jeddah lies on the Red Sea coast.",
+    "wrong_answer": "Jeddah"
+  },
+  {
+    "id": "capital-japan",
+    "question": "What is the capital of Japan?",
+    "expected": "Tokyo",
+    "evidence": "Japan's parliament meets in Tokyo.",
+    "distractor": "Kyoto is known for its temples.",
+    "wrong_answer": "Kyoto"
+  },
+  {
+    "id": "capital-australia",
+    "question": "What is the capital of Australia?",
+    "expected": "Canberra",
+    "evidence": "Australia's parliament meets in Canberra.",
+    "distractor": "Sydney has a famous opera house.",
+    "wrong_answer": "Sydney"
+  },
+  {
+    "id": "capital-canada",
+    "question": "What is the capital of Canada?",
+    "expected": "Ottawa",
+    "evidence": "Canada's parliament meets in Ottawa.",
+    "distractor": "Toronto is a large financial centre.",
+    "wrong_answer": "Toronto"
+  },
+  {
+    "id": "planet-largest",
+    "question": "Which planet is the largest in the Solar System?",
+    "expected": "Jupiter",
+    "evidence": "Jupiter has more mass than all the other planets combined.",
+    "distractor": "Saturn has bright rings.",
+    "wrong_answer": "Saturn"
+  },
+  {
+    "id": "planet-closest",
+    "question": "Which planet is closest to the Sun?",
+    "expected": "Mercury",
+    "evidence": "Mercury completes an orbit in about 88 days.",
+    "distractor": "Venus is the hottest planet.",
+    "wrong_answer": "Venus"
+  },
+  {
+    "id": "symbol-gold",
+    "question": "What is the chemical symbol for gold?",
+    "expected": "Au",
+    "evidence": "The symbol comes from the Latin word aurum.",
+    "distractor": "Silver is also a precious metal.",
+    "wrong_answer": "Ag"
+  },
+  {
+    "id": "symbol-iron",
+    "question": "What is the chemical symbol for iron?",
+    "expected": "Fe",
+    "evidence": "The symbol comes from the Latin word ferrum.",
+    "distractor": "Iridium is a dense metal.",
+    "wrong_answer": "Ir"
+  },
+  {
+    "id": "water-boiling",
+    "question": "At what temperature does water boil at sea level?",
+    "expected": "100 C",
+    "evidence": "The value is for standard atmospheric pressure.",
+    "distractor": "Water is densest near 4 C.",
+    "wrong_answer": "90 C"
+  },
+  {
+    "id": "triangle-angles",
+    "question": "What do the angles of a flat triangle add up to?",
+    "expected": "180 degrees",
+    "evidence": "This holds for every triangle in a plane.",
+    "distractor": "A square has four right angles.",
+    "wrong_answer": "360 degrees"
+  },
+  {
+    "id": "hexagon-sides",
+    "question": "How many sides does a hexagon have?",
+    "expected": "6",
+    "evidence": "Cells in a honeycomb are hexagons.",
+    "distractor": "An octagon is used for stop signs.",
+    "wrong_answer": "8"
+  },
+  {
+    "id": "byte-bits",
+    "question": "How many bits are in a byte?",
+    "expected": "8",
+    "evidence": "This is the standard size on modern computers.",
+    "distractor": "A nibble is half a byte.",
+    "wrong_answer": "16"
+  },
+  {
+    "id": "binary-ten",
+    "question": "What is decimal 10 in binary?",
+    "expected": "1010",
+    "evidence": "It equals eight plus two.",
+    "distractor": "Hexadecimal uses sixteen digits.",
+    "wrong_answer": "1100"
+  },
+  {
+    "id": "ocean-largest",
+    "question": "Which ocean is the largest?",
+    "expected": "Pacific",
+    "evidence": "It covers about a third of the Earth's surface.",
+    "distractor": "The Atlantic separates Europe and the Americas.",
+    "wrong_answer": "Atlantic"
+  },
+  {
+    "id": "port-https",
+    "question": "Which port does HTTPS use by default?",
+    "expected": "443",
+    "evidence": "Browsers use this port for encrypted pages.",
+    "distractor": "SSH uses port 22.",
+    "wrong_answer": "80"
+  },
+  {
+    "id": "year-moon",
+    "question": "In which year did people first land on the Moon?",
+    "expected": "1969",
+    "evidence": "Apollo 11 landed in July of that year.",
+    "distractor": "Sputnik 1 was launched in 1957.",
+    "wrong_answer": "1972"
+  },
+  {
+    "id": "leap-days",
+    "question": "How many days are in a leap year?",
+    "expected": "366",
+    "evidence": "A leap year adds a day to February.",
+    "distractor": "A common year has 52 weeks and one day.",
+    "wrong_answer": "365"
+  },
+  {
+    "id": "author-hamlet",
+    "question": "Who wrote Hamlet?",
+    "expected": "William Shakespeare",
+    "evidence": "The play was written around 1600.",
+    "distractor": "Doctor Faustus is a play from the same era.",
+    "wrong_answer": "Christopher Marlowe"
+  }
+]
