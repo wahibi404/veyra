@@ -35,12 +35,14 @@ def to_html(report):
         [([t["case_id"], t["strategy"], t["condition"], t["expected"], t["response"],
            "yes" if t["correct"] else "no"], not t["correct"]) for t in report["trials"]],
     )
+    settings = report["model_settings"]
+    model = f"<p>Model {escape(settings['model'])}, build {escape(settings['digest'][:12])}.</p>" if settings else ""
     return (
         '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1">'
         f"<title>Veyra report</title><style>{STYLE}</style></head><body><h1>Veyra report</h1>"
         f"<p>Run {escape(report['run_id'])}: {report['case_count']} cases, {report['trial_count']} trials.</p>"
-        f"<h2>Summary</h2>{summary}<h2>Trials</h2>{trials}</body></html>\n"
+        f"{model}<h2>Summary</h2>{summary}<h2>Trials</h2>{trials}</body></html>\n"
     )
 
 

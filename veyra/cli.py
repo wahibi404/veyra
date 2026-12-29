@@ -4,8 +4,10 @@ import argparse
 import sys
 
 from veyra.cases import load_cases
+from veyra.ollama import DEFAULT_HOST, ollama_strategies
 from veyra.report import write_html, write_json
 from veyra.runner import run
+from veyra.strategies import STRATEGIES
 
 
 def main(argv=None):
@@ -13,9 +15,15 @@ def main(argv=None):
     parser.add_argument("--cases", required=True, help="JSON file with the test cases")
     parser.add_argument("--output", required=True, help="where to write the JSON report")
     parser.add_argument("--html", help="also write an HTML report to this path")
+    parser.add_argument("--ollama", metavar="MODEL", help="also test this model on a running Ollama server")
+    parser.add_argument("--host", default=DEFAULT_HOST, help="Ollama address (default: %(default)s)")
     args = parser.parse_args(argv)
     try:
-        report = run(load_cases(args.cases))
+        cases, strategies, settings = load_cases(args.cases), dict(STRATEGIES), None
+        if args.ollama:
+            models, settings = ollama_strategies(args.ollama, args.host.rstrip("/"))
+            strategies.update(models)
+        report = run(cases, strategies, settings)
         write_json(report, args.output)
         if args.html:
             write_html(report, args.html)

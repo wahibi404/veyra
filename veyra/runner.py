@@ -25,8 +25,8 @@ def _summary(trials):
     }
 
 
-def run(cases, strategies=None):
-    """Return a report. The same cases and strategies always give the same report."""
+def run(cases, strategies=None, settings=None):
+    """Return a report. The run ID depends on the cases, the settings and every response."""
     strategies = strategies or STRATEGIES
     trials = []
     for name, answer in strategies.items():
@@ -44,13 +44,12 @@ def run(cases, strategies=None):
                     "response": response,
                     "correct": response.strip().casefold() == case.expected.casefold(),
                 })
-    identity = json.dumps(
-        {"version": __version__, "cases": [asdict(c) for c in cases], "trials": trials},
-        sort_keys=True, ensure_ascii=False,
-    )
+    content = {"version": __version__, "cases": [asdict(c) for c in cases], "trials": trials, "settings": settings}
+    identity = json.dumps(content, sort_keys=True, ensure_ascii=False)
     return {
         "run_id": hashlib.sha256(identity.encode("utf-8")).hexdigest()[:16],
         "veyra_version": __version__,
+        "model_settings": settings,
         "case_count": len(cases),
         "trial_count": len(trials),
         "conditions": list(CONDITIONS),
